@@ -1,0 +1,6 @@
+pdfplumber
+python-dotenv
+sentence-transformers
+faiss-cpu
+groq
+numpy
