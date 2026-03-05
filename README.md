@@ -6,39 +6,12 @@ An AI-powered system that **parses credit card PDF statements**, **generates fin
 
 ## 🏗️ Architecture
 
-```
-PDF Statements (data/)
-        │
-        ▼
-┌─────────────────────────────────────────┐
-│  Part 1 — Parsing Engine (main.py)      │
-│  ┌───────────┐ ┌───────────┐ ┌────────┐ │
-│  │ PDF Reader │→│ Extractor │→│Classify│ │
-│  │ pdfplumber │ │  Groq API │ │Groq API│ │
-│  └───────────┘ └───────────┘ └────────┘ │
-└──────────────────┬──────────────────────┘
-                   │  Structured JSON (outputs/)
-                   ▼
-┌─────────────────────────────────────────┐
-│  Part 2 — Insights Engine               │
-│  ┌────────────┐  ┌───────────┐          │
-│  │ Calculator │→ │ Formatter │          │
-│  │ Pure Python │  │           │          │
-│  └────────────┘  └───────────┘          │
-└──────────────────┬──────────────────────┘
-                   │  insights_*.json (outputs/)
-                   ▼
-┌─────────────────────────────────────────┐
-│  Part 3 — Chat Assistant (chat.py)      │
-│  ┌────────┐ ┌──────┐ ┌────────┐        │
-│  │Chunker │→│FAISS │→│Retriever│        │
-│  └────────┘ │Index │ └───┬────┘        │
-│             └──────┘     │              │
-│             ┌────────────▼────────────┐ │
-│             │   Chat Engine (Groq)    │ │
-│             └─────────────────────────┘ │
-└─────────────────────────────────────────┘
-```
+
+![image](https://github.com/Amruth-varsh/Amruth-varsh/blob/main/jupiter_m.gif)<!-- GIF SECTION -->
+<div style="display: flex; justify-content: center; ">
+<!--     <img src="" height="auto" width="auto" /> -->
+</div>
+
 
 ---
 
